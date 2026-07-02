@@ -1,0 +1,7 @@
+id_transacao,data,descricao,valor
+TX001,2026-07-01,Venda cliente A,1500.00
+TX002,2026-07-01,Pagamento fornecedor,-800.00
+TX003,2026-07-02,Boleto de energia,-255.50
+TX004,2026-07-02,Aporte do socio,3000.00
+TX006,2026-07-03,Venda cliente B,1200.00
+TX007,2026-07-03,Reembolso cliente,-90.00
